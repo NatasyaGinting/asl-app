@@ -1,0 +1,3 @@
+Dataset,Jumlah citra,Accuracy (%),Loss,Macro precision (%),Macro recall (%),Macro F1-score (%),Prediksi salah
+ROI,900,100.0,3.266147177782841e-05,100.0,100.0,100.0,0
+Tanpa ROI,900,100.0,3.4969102671311703e-06,100.0,100.0,100.0,0

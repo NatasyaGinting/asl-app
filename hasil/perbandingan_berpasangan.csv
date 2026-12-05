@@ -1,0 +1,4 @@
+Subset,Keduanya benar,Hanya ROI benar,Hanya Non-ROI benar,Keduanya salah,Selisih ROI - Non-ROI (poin %),McNemar p (eksak)
+Semua test,11698,0,2,0,-0.017094017094021474,0.5
+Detected saja,9210,0,1,0,-0.0108565845185149,1.0
+Fallback saja,2488,0,1,0,-0.04017677782242046,1.0

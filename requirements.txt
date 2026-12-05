@@ -1,0 +1,8 @@
+# Samakan versi TensorFlow/Keras dengan Colab (cek di Colab: !pip list | grep -E "tensorflow|keras")
+tensorflow>=2.16
+mediapipe>=0.10.32,<2
+opencv-python
+numpy
+pandas
+streamlit>=1.40
+matplotlib

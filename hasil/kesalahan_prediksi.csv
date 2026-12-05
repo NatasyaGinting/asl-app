@@ -1,0 +1,3 @@
+path,label,split,status,detected,file,rel,y,roi_path,noroi_path,roi_pred,roi_benar,roi_confidence,noroi_pred,noroi_benar,noroi_confidence
+/content/drive/MyDrive/CV_ASL_Kelompok3/asl_roi_224/test/C/C2187.jpg,C,test,detected,True,C2187.jpg,test/C/C2187.jpg,2,/content/eval_asl/roi/test/C/C2187.jpg,/content/eval_asl/noroi/test/C/C2187.jpg,N,False,0.6029643,C,True,1.0
+/content/drive/MyDrive/CV_ASL_Kelompok3/asl_roi_224/test/G/G2036.jpg,G,test,fallback_original,False,G2036.jpg,test/G/G2036.jpg,6,/content/eval_asl/roi/test/G/G2036.jpg,/content/eval_asl/noroi/test/G/G2036.jpg,H,False,0.8026109,G,True,0.9981065
